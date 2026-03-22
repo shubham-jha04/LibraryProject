@@ -1,0 +1,48 @@
+.addBook-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: none;
+  padding: 20px;
+}
+
+/* Container box */
+.addBook-container {
+  background:none;
+  padding: 40px 50px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.addBook-container input {
+  padding: 12px 15px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.addBook-container input:focus {
+  border-color: #007bff;
+}
+
+.addBook-container button {
+  padding: 14px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.addBook-container button:hover {
+  background-color: #0056b3;
+}

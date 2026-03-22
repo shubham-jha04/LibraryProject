@@ -1,0 +1,110 @@
+.borrow-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 60vh;
+  padding: 40px 20px;
+  margin-top: 35px;
+  background:none;
+}
+
+.borrow-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  backdrop-filter: blur(6px);
+  color: white;
+}
+
+.borrow-content {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.book-image {
+  flex: 1;
+  max-width: 350px;
+}
+
+.book-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.borrow-form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 250px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #fff;
+}
+
+.form-group input {
+  padding: 12px 14px;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  outline: none;
+  transition: border 0.3s ease, background 0.3s ease;
+}
+
+.form-group input:focus {
+  border: 1px solid #007bff;
+  background-color: rgba(255,255,255,0.2);
+}
+
+.borrow-btn {
+  padding: 12px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.borrow-btn:hover {
+  background-color: #0056b3;
+}
+
+.date{
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .borrow-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .book-image, .borrow-form {
+    max-width: 100%;
+  }
+}
